@@ -2,6 +2,10 @@ name: Rueckblick-Test
 
 on:
   workflow_dispatch:
+    inputs:
+      since:
+        description: "Startdatum des Rueckblicks (JJJJ-MM-TT)"
+        default: "2021-12-09"
 
 permissions:
   issues: write
@@ -15,10 +19,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python paper_trade.py --ticker EUNL.DE --strategy sma --params 50 200 --since 2026-11-02
+      - name: Rueckblick berechnen
+        run: python rueckblick.py --ticker EUNL.DE --since "${{ inputs.since }}" | tee report.md
       - name: Testbericht als Issue
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          python -c 'import pandas as pd; r=pd.read_csv("paper_log.csv").iloc[-1]; print(f"TESTBERICHT (rueckwirkend ab 02.11.2026, nur zur Ansicht)\n\nStand: {r.datum}\nSignal fuer morgen: {r.signal_fuer_morgen}\nPapier-Strategie: {r.papier_strategie_eur} EUR (Start 1000)\nPapier Kaufen+Halten: {r.papier_kaufen_halten_eur} EUR (Start 1000)")' > report.md
-          gh issue create --title "TEST Rueckblick-Bericht $(date +%F)" --body-file report.md
+        run: gh issue create --title "TEST Rueckblick ab ${{ inputs.since }}" --body-file report.md
