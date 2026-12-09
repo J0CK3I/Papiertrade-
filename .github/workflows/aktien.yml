@@ -1,0 +1,26 @@
+name: Aktien-Vergleich
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Startdatum (JJJJ-MM-TT)"
+        default: "2021-12-09"
+
+permissions:
+  issues: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python vergleich_aktien.py --since "${{ inputs.since }}" | tee report.md
+      - name: Bericht als Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "AKTIEN-VERGLEICH ab ${{ inputs.since }}" --body-file report.md
