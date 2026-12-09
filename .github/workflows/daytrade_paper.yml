@@ -1,0 +1,39 @@
+name: Papier-Daytrading
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # Mo-Fr 22:30 UTC, nach US-Boersenschluss
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python paper_daytrade.py --since 2026-12-10
+      - name: Log speichern
+        run: |
+          if [ -f daytrade_log.csv ]; then
+            git config user.name "paper-bot"
+            git config user.email "paper-bot@users.noreply.github.com"
+            git add daytrade_log.csv
+            git commit -m "Papier-Daytrading Update" || echo "nichts zu committen"
+            git pull --rebase -q || true
+            git push
+          fi
+      - name: Wochenbericht (freitags) als Issue
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f report_daytrade.md ] && [ "$(date -u +%u)" = "5" ]; then
+            gh issue create --title "Daytrading Wochenbericht $(date +%F)" --body-file report_daytrade.md
+          fi
