@@ -1,0 +1,20 @@
+{
+ "hinweis": "Nur Aktivieren/Beenden von Strategien aus der festen Liste. Kein Code wird vom Review geaendert.",
+ "aktiv": {
+  "Immer: Eroeffnung kaufen, Schluss verkaufen": "2026-12-10",
+  "Gap-Down kaufen (Eroeffnung >1 % unter Vortag)": "2026-12-10",
+  "Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag)": "2026-12-10",
+  "IBS-Rueckkehr (Vortag schloss nahe Tagestief)": "2026-12-10",
+  "Ausbruch ueber Vortageshoch, Ausstieg Schluss": "2026-12-10",
+  "Zufalls-Kontrolle (10 % der Werte)": "2026-12-10"
+ },
+ "beendet": {},
+ "kandidaten_reihenfolge": [
+  "K1 Gap-Down 2 % kaufen",
+  "K2 Vortagesverlierer (unter -3 %) kaufen",
+  "K3 Vortagesgewinner (ueber +3 %) mitgehen",
+  "K4 IBS extrem (unter 0,1) kaufen",
+  "K5 Gap-Down plus IBS niedrig",
+  "K6 Inside-Day-Ausbruch"
+ ]
+}

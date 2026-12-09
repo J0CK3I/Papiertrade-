@@ -37,6 +37,24 @@ def strategien(d):
     return s
 
 
+def kandidaten(d):
+    """Vorab festgelegte Ersatz-Strategien (Reihenfolge = Einsatz-Reihenfolge). Werden nur per Konfiguration aktiviert."""
+    O, H, L, C = d["Open"], d["High"], d["Low"], d["Close"]
+    pc, ph = C.shift(1), H.shift(1)
+    ret_prev = C.shift(1) / C.shift(2) - 1
+    ibs_prev = ((C - L) / (H - L).replace(0, np.nan)).shift(1)
+    ok = O.notna() & C.notna() & pc.notna()
+    inside = (H.shift(1) < H.shift(2)) & (L.shift(1) > L.shift(2))
+    s = {}
+    s["K1 Gap-Down 2 % kaufen"] = (ok & (O < pc * 0.98), C / O - 1)
+    s["K2 Vortagesverlierer (unter -3 %) kaufen"] = (ok & (ret_prev < -0.03), C / O - 1)
+    s["K3 Vortagesgewinner (ueber +3 %) mitgehen"] = (ok & (ret_prev > 0.03), C / O - 1)
+    s["K4 IBS extrem (unter 0,1) kaufen"] = (ok & (ibs_prev < 0.1), C / O - 1)
+    s["K5 Gap-Down plus IBS niedrig"] = (ok & (O < pc * 0.99) & (ibs_prev < 0.3), C / O - 1)
+    s["K6 Inside-Day-Ausbruch"] = (ok & inside & (H > ph), C / np.maximum(O, ph) - 1)
+    return s
+
+
 def pf(ret, sig, cost):
     r = (ret - cost).where(sig)
     return r.mean(axis=1).fillna(0)
