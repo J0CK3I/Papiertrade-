@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python paper_trade.py --ticker EUNL.DE --strategy sma --params 50 200 --since 2026-12-10
+      - run: python paper_multi.py --ticker EUNL.DE --since 2026-12-10
       - name: Log speichern
         run: |
           if [ -f paper_log.csv ]; then
@@ -28,11 +28,10 @@ jobs:
             git commit -m "Papierhandel Update" || echo "nichts zu committen"
             git push
           fi
-      - name: Wochenbericht als Issue (loest Benachrichtigung aus)
+      - name: Wochenbericht als Issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -f paper_log.csv ]; then
-            python -c 'import pandas as pd; r=pd.read_csv("paper_log.csv").iloc[-1]; print(f"Stand: {r.datum}\nSignal fuer morgen: {r.signal_fuer_morgen}\nPapier-Strategie: {r.papier_strategie_eur} EUR (Start 1000)\nPapier Kaufen+Halten: {r.papier_kaufen_halten_eur} EUR (Start 1000)")' > report.md
+          if [ -f report.md ]; then
             gh issue create --title "Papierhandel Wochenbericht $(date +%F)" --body-file report.md
           fi
