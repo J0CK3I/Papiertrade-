@@ -22,7 +22,7 @@ def lade(tickers, start):
     return df.dropna(axis=1, how="all").ffill(limit=5)
 
 
-def momentum(prices, lookback, top_frac, market_filter, fee=0.001, skip=21, sma=200):
+def momentum(prices, lookback, top_frac, market_filter, fee=0.001, skip=21, sma=200, with_weights=False):
     ret = prices.pct_change().fillna(0)
     score = (prices.shift(skip) / prices.shift(lookback) - 1)
     ew = (1 + ret.mean(axis=1)).cumprod()
@@ -45,6 +45,8 @@ def momentum(prices, lookback, top_frac, market_filter, fee=0.001, skip=21, sma=
     pos = pd.DataFrame(w, index=prices.index, columns=prices.columns).shift(1).fillna(0)
     gross = (pos * ret).sum(axis=1)
     turnover = pos.diff().abs().sum(axis=1).fillna(0)
+    if with_weights:
+        return gross - fee * turnover, turnover, pd.DataFrame(w, index=prices.index, columns=prices.columns)
     return gross - fee * turnover, turnover
 
 

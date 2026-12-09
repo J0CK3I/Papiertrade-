@@ -20,18 +20,19 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python paper_aktien.py --since 2026-12-10
       - run: python paper_multi.py --ticker EUNL.DE --since 2026-12-10
+      - run: python paper_momentum.py --since 2026-12-10
       - name: Logs speichern
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          git add paper_log.csv paper_log_aktien.csv 2>/dev/null || true
+          git add paper_log.csv paper_log_aktien.csv paper_log_momentum.csv 2>/dev/null || true
           git commit -m "Papierhandel Update" || echo "nichts zu committen"
           git push
       - name: Wochenbericht als Issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -f report_aktien.md ]; then
-            { cat report_aktien.md; echo; echo "Zum Vergleich: MSCI-World-ETF (EUNL.DE)"; echo; cat report.md; } > bericht.md
+          if [ -f report_aktien.md ] && [ -f report_momentum.md ]; then
+            { cat report_momentum.md; echo; echo "---"; echo; cat report_aktien.md; echo; echo "Zum Vergleich: MSCI-World-ETF (EUNL.DE)"; echo; cat report.md; } > bericht.md
             gh issue create --title "Papierhandel Wochenbericht $(date +%F)" --body-file bericht.md
           fi
