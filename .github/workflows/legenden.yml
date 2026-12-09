@@ -1,0 +1,22 @@
+name: Legenden-Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python legenden_lab.py | tee report.md
+      - name: Bericht als Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "LEGENDEN-TEST Buffett, Dalio, Faber, Turtle u. a." --body-file report.md
