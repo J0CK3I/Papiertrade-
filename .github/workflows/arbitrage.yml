@@ -1,0 +1,51 @@
+name: Arbitrage-Messlabor
+
+on:
+  schedule:
+    - cron: "7 0,3,6,9,12,15,18,21 * * *"   # alle 3 Stunden, je 5 Messungen
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas tabulate
+      - run: python arbitrage_lab.py --samples 5 --pause 30
+      - name: Log speichern
+        run: |
+          if [ -f arbitrage_log.csv ]; then
+            git config user.name "paper-bot"
+            git config user.email "paper-bot@users.noreply.github.com"
+            git add arbitrage_log.csv
+            git commit -m "Arbitrage-Messung" || echo "nichts zu committen"
+            git pull --rebase -q || true
+            git push
+          fi
+      - name: Bericht
+        run: |
+          if [ -f arbitrage_log.csv ]; then python arbitrage_report.py; fi
+      - name: Wochenbericht (freitags, letzter Lauf des Tages) als Issue
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f report_arbitrage.md ] && [ "$(date -u +%u)" = "5" ] && [ "$(date -u +%H)" -ge 21 ]; then
+            gh issue create --title "Arbitrage-Messlabor $(date +%F)" --body-file report_arbitrage.md
+          fi
+      - name: Bericht bei manuellem Start als Issue
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f report_arbitrage.md ]; then
+            gh issue create --title "Arbitrage-Messlabor Testlauf $(date +%F)" --body-file report_arbitrage.md
+          fi
