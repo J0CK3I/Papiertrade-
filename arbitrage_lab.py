@@ -97,10 +97,11 @@ def forex_messung(jetzt):
         return []
     bid = {k: v[0] for k, v in q.items()}
     ask = {k: v[1] for k, v in q.items()}
-    # Weg 1: 1 EUR -> USD (EURUSD bid) -> GBP (GBPUSD ask) -> EUR (EURGBP bid)
-    w1 = bid["EURUSD"] / ask["GBPUSD"] * bid["EURGBP"] - 1
-    # Weg 2: 1 EUR -> GBP (EURGBP ask) -> USD (GBPUSD bid) -> EUR (EURUSD ask)
-    w2 = bid["GBPUSD"] / ask["EURGBP"] / ask["EURUSD"] - 1
+    # Kurse: EURUSD = USD je EUR, GBPUSD = USD je GBP, EURGBP = GBP je EUR
+    # Weg 1: EUR -> USD (EURUSD bid) -> GBP (GBPUSD ask) -> EUR (EURGBP ask)
+    w1 = bid["EURUSD"] / ask["GBPUSD"] / ask["EURGBP"] - 1
+    # Weg 2: EUR -> GBP (EURGBP bid) -> USD (GBPUSD bid) -> EUR (EURUSD ask)
+    w2 = bid["EURGBP"] * bid["GBPUSD"] / ask["EURUSD"] - 1
     zeilen = []
     for name, brutto in (("EUR>USD>GBP>EUR", w1), ("EUR>GBP>USD>EUR", w2)):
         # drei Handelsschritte, daher Gebuehr dreimal
