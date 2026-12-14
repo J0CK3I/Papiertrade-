@@ -1,11 +1,11 @@
-# Ereigniskalender (Datendatei, Stand 2026-12-13)
+# Ereigniskalender (Datendatei, Stand 2026-12-14)
 
 | Datum/Zeitraum | Ereignis | Art | Fenster aktiv ab | Quelle |
 |---|---|---|---|---|
 | laufend | Ukraine: Feiertags-Waffenruhen 31.12.-02.01. und 06.-08.01. zugesagt, 24.-26.12. offen; Gefangenenaustausch ca. 15./16.12. | Verhandlungen | laufend | Al Jazeera 11.12.2026 |
-| laufend | Iran-Krieg / Strasse von Hormus: neue Tanker-Treffer, Oel dennoch auf Tief seit August (US-Repraesentantenhaus gegen Krieg ohne Mandat); Trump haelt Angriffe Anfang 2027 offen | Geopolitik/Energie | laufend | Reuters/Euronext 11.12.2026; TampaFP 12.12.2026 |
+| laufend | Iran-Krieg / Strasse von Hormus: Iran meldet 5 Tanker auf Minen (13.12., US-Militaer dementiert), Oel nach -7,5 % Wochenverlust nahe Tief seit August; US-Repraesentantenhaus fuer Ende der Kampfhandlungen | Geopolitik/Energie | laufend | Reuters/Cyprus Mail 13.12.2026; Saxo 14.12.2026; Newsquawk 14.12.2026 |
 | laufend | Sorgen um KI-Finanzierung, US-Tech und DAX unter Druck | Marktstress | laufend | aktiencheck.de 11.12.2026 |
-| 2026-12-14 bis 2026-12-15 | G20-Gipfel Miami (Putin per Video, Ukraine nicht eingeladen) | Gipfel | 2026-12-11 | Kyiv Independent 13.12.2026; finanzen.net Wochenvorschau KW51 |
+| 2026-12-14 bis 2026-12-15 | G20-Gipfel Miami (Putin per Video, Ukraine nicht eingeladen; Trump-Xi-Dinner am 15.12. zu Handel/Chips) | Gipfel | 2026-12-11 | RFE/RL 14.12.2026; Newsquawk 14.12.2026 |
 | 2026-12-15 / 2026-12-16 | US-Erzeugerpreise / US-Einzelhandel (November) | Konjunkturdaten | 2026-12-12 | marketsunpacked Dez. 2026 |
 | 2026-12-14 / 2026-12-17 | Quartalszahlen Oracle und Micron (Test fuer KI-Finanzierung) | Marktstress KI | 2026-12-11 | aktiencheck.de 12.12.2026 |
 | 2026-12-17 | EZB (Erwartung Einlagensatz 2,50 -> 2,75 %) und Bank of England | Zinsentscheid | 2026-12-14 | aktiencheck.de 12.12.2026; finanzen.net Wochenvorschau KW51 |
