@@ -1,0 +1,26 @@
+name: Gold-Labor
+
+on:
+  workflow_dispatch:
+    inputs:
+      ticker:
+        description: "Gold-Ticker (GLD = Gold-ETF in USD)"
+        default: "GLD"
+
+permissions:
+  issues: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt tabulate
+      - run: python gold_lab.py --ticker "${{ inputs.ticker }}" --years 5 | tee report.md
+      - name: Bericht als Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "GOLD-Labor ${{ inputs.ticker }} 5 Jahre" --body-file report.md
