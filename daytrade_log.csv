@@ -4,58 +4,70 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-14,DE (DAX-Werte),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",33,0.0019137276702146696,0.0009137276702146696,0.0009137276702146688
 2026-12-15,DE (DAX-Werte),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",14,-0.007612198619680798,-0.008612198619680798,-0.008612198619680798
 2026-12-16,DE (DAX-Werte),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",2,-0.010206284499088392,-0.011206284499088393,-0.011206284499088393
+2026-12-17,DE (DAX-Werte),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",0,0.0,0.0,0.0
 2026-12-10,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),2,-0.00717648031120216,-0.008176480311202161,-0.008176480311202161
 2026-12-11,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),23,0.0016417914243275018,0.0006417914243275018,0.0006417914243275009
 2026-12-14,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),0,0.0,0.0,0.0
 2026-12-15,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),2,0.01170850825723535,0.01070850825723535,0.01070850825723535
 2026-12-16,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),4,0.004019710639781238,0.0030197106397812376,0.0030197106397812376
+2026-12-17,DE (DAX-Werte),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),0,0.0,0.0,0.0
 2026-12-10,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),2,-0.0041016079615630585,-0.0051016079615630585,-0.005101607961563059
 2026-12-11,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-14,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),3,0.005066270376086683,0.004066270376086683,0.004066270376086682
 2026-12-15,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-16,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),1,-0.00554530966033806,-0.00654530966033806,-0.00654530966033806
+2026-12-17,DE (DAX-Werte),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-10,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),13,-0.007978564926110078,-0.008978564926110079,-0.008978564926110079
 2026-12-11,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),32,0.002929062747670644,0.0019290627476706438,0.001929062747670643
 2026-12-14,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),0,0.0,0.0,0.0
 2026-12-15,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),12,-0.011838532706547592,-0.012838532706547591,-0.012838532706547593
 2026-12-16,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),16,-0.0023675826705489983,-0.0033675826705489983,-0.003367582670548999
+2026-12-17,DE (DAX-Werte),IBS-Rueckkehr (Vortag schloss nahe Tagestief),0,0.0,0.0,0.0
 2026-12-10,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",40,-0.004806044938322529,-0.005806044938322529,-0.00580604493832253
 2026-12-11,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",40,0.0027874210426766465,0.0017874210426766465,0.0017874210426766456
 2026-12-14,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",40,0.0016370109440973363,0.0006370109440973363,0.0006370109440973354
 2026-12-15,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",40,-0.005780837844308329,-0.006780837844308329,-0.0067808378443083295
 2026-12-16,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",40,-0.0032893911071941286,-0.004289391107194129,-0.0042893911071941295
+2026-12-17,DE (DAX-Werte),"Immer: Eroeffnung kaufen, Schluss verkaufen",0,0.0,0.0,0.0
 2026-12-10,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),5,-0.004117444305551077,-0.005117444305551077,-0.005117444305551077
 2026-12-11,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),6,-0.0034040240711047387,-0.004404024071104739,-0.00440402407110474
 2026-12-14,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),3,0.013606353232362403,0.012606353232362404,0.012606353232362403
 2026-12-15,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),4,-0.005015237195711064,-0.006015237195711064,-0.006015237195711065
 2026-12-16,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),5,-0.00483009931802556,-0.00583009931802556,-0.005830099318025561
+2026-12-17,DE (DAX-Werte),Zufalls-Kontrolle (10 % der Werte),0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",11,-0.028949724403338217,-0.029949724403338217,-0.029949724403338217
 2026-12-11,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",13,-0.0015690626873398916,-0.0025690626873398916,-0.0025690626873398925
 2026-12-14,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",18,-0.016138625664641734,-0.017138625664641735,-0.017138625664641735
 2026-12-15,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",5,-0.004206695319228748,-0.005206695319228748,-0.005206695319228749
 2026-12-16,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",17,0.004463129064312382,0.0034631290643123824,0.0034631290643123815
+2026-12-17,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),24,-0.018699262893235428,-0.01969926289323543,-0.01969926289323543
 2026-12-11,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),8,0.00785247678764353,0.006852476787643531,0.00685247678764353
 2026-12-14,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),1,-0.004705900304457722,-0.005705900304457722,-0.005705900304457722
 2026-12-15,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),5,-0.010153664349738013,-0.011153664349738013,-0.011153664349738013
 2026-12-16,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),13,0.003415049389841991,0.002415049389841991,0.0024150493898419906
+2026-12-17,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),2,-0.013439190248965727,-0.014439190248965728,-0.014439190248965728
 2026-12-11,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),4,0.02961595768920966,0.02861595768920966,0.02861595768920966
 2026-12-14,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),7,0.001628267721884196,0.0006282677218841959,0.0006282677218841951
 2026-12-15,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),9,-0.004150589932743556,-0.005150589932743556,-0.0051505899327435566
 2026-12-16,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),11,0.005736451587917357,0.004736451587917357,0.004736451587917356
+2026-12-17,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),7,-0.0044706971166870646,-0.005470697116687065,-0.0054706971166870655
 2026-12-11,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),31,0.005645250125697073,0.004645250125697073,0.004645250125697072
 2026-12-14,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),21,-0.007600112897975252,-0.008600112897975253,-0.008600112897975253
 2026-12-15,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),30,-0.006944526708122915,-0.007944526708122915,-0.007944526708122917
 2026-12-16,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),32,0.006520440696994128,0.005520440696994128,0.005520440696994127
+2026-12-17,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.015404537990269349,-0.01640453799026935,-0.01640453799026935
 2026-12-11,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,0.0039285206670744,0.0029285206670743996,0.002928520667074399
 2026-12-14,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.012730731185864368,-0.013730731185864369,-0.013730731185864369
 2026-12-15,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.009936567645248109,-0.01093656764524811,-0.01093656764524811
 2026-12-16,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,0.0069351419921678615,0.0059351419921678614,0.005935141992167861
+2026-12-17,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",0,0.0,0.0,0.0
 2026-12-10,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),5,-0.019443320504211447,-0.020443320504211448,-0.020443320504211448
 2026-12-11,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),7,0.011582399868808888,0.010582399868808889,0.010582399868808887
 2026-12-14,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),5,-0.007538295372291071,-0.00853829537229107,-0.00853829537229107
 2026-12-15,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),6,-0.016127671802616834,-0.017127671802616835,-0.017127671802616835
 2026-12-16,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),7,0.018337458091506015,0.017337458091506015,0.017337458091506015
+2026-12-17,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),0,0.0,0.0,0.0
