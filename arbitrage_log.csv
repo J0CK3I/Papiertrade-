@@ -3119,3 +3119,133 @@ zeit_utc,markt,pfad,brutto_pct,netto_fee010_pct,netto_fee025_pct
 2026-12-20 17:11:15,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.1965,-0.3959,-0.6943
 2026-12-20 17:11:15,Forex Dreieck,EUR>USD>GBP>EUR,-0.003,-0.3027,-0.7511
 2026-12-20 17:11:15,Forex Dreieck,EUR>GBP>USD>EUR,-0.0091,-0.3088,-0.7572
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Kraken / verkaufe Coinbase,-0.0246,-0.2244,-0.5233
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitstamp,-0.0088,-0.2086,-0.5075
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1336,-0.3331,-0.6317
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Coinbase / verkaufe Kraken,-0.0231,-0.2228,-0.5217
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0305,-0.2303,-0.5291
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1553,-0.3547,-0.6532
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Kraken,0.0012,-0.1986,-0.4975
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.022,-0.2218,-0.5207
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.131,-0.3305,-0.6291
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0622,-0.2619,-0.5606
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0854,-0.2851,-0.5838
+2026-12-20 21:26:46,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0696,-0.2693,-0.568
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Kraken / verkaufe Coinbase,-0.04,-0.2397,-0.5385
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitstamp,-0.0034,-0.2032,-0.5022
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1564,-0.3558,-0.6543
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Coinbase / verkaufe Kraken,-0.0186,-0.2184,-0.5173
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.009,-0.2087,-0.5077
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1619,-0.3613,-0.6598
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Kraken,-0.0193,-0.219,-0.5179
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0461,-0.2459,-0.5447
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1626,-0.362,-0.6605
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Kraken,-0.1184,-0.3179,-0.6165
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.1452,-0.3447,-0.6432
+2026-12-20 21:26:46,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.1087,-0.3083,-0.6069
+2026-12-20 21:26:46,Forex Dreieck,EUR>USD>GBP>EUR,-0.0038,-0.3035,-0.7519
+2026-12-20 21:26:46,Forex Dreieck,EUR>GBP>USD>EUR,-0.0044,-0.3041,-0.7525
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Kraken / verkaufe Coinbase,0.0009,-0.1989,-0.4979
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitstamp,0.0035,-0.1963,-0.4952
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitfinex,-0.135,-0.3345,-0.6331
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Coinbase / verkaufe Kraken,-0.0218,-0.2216,-0.5205
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.018,-0.2178,-0.5167
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1565,-0.356,-0.6545
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Kraken,-0.0038,-0.2036,-0.5025
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0027,-0.2025,-0.5014
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1385,-0.3381,-0.6366
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0482,-0.248,-0.5468
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0472,-0.2469,-0.5457
+2026-12-20 21:27:19,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0445,-0.2442,-0.543
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Kraken / verkaufe Coinbase,-0.0103,-0.2101,-0.509
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitstamp,0.0014,-0.1984,-0.4974
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1364,-0.3359,-0.6345
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Coinbase / verkaufe Kraken,-0.0124,-0.2122,-0.5111
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0041,-0.2039,-0.5029
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1419,-0.3414,-0.6399
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Kraken,-0.009,-0.2087,-0.5077
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0124,-0.2122,-0.5111
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1385,-0.338,-0.6365
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Kraken,-0.1184,-0.3179,-0.6165
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.1218,-0.3213,-0.6199
+2026-12-20 21:27:19,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.1101,-0.3097,-0.6083
+2026-12-20 21:27:19,Forex Dreieck,EUR>USD>GBP>EUR,-0.0065,-0.3062,-0.7545
+2026-12-20 21:27:19,Forex Dreieck,EUR>GBP>USD>EUR,-0.0035,-0.3032,-0.7516
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Kraken / verkaufe Coinbase,-0.0038,-0.2036,-0.5026
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitstamp,-0.0004,-0.2002,-0.4992
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1585,-0.358,-0.6565
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Coinbase / verkaufe Kraken,-0.0174,-0.2172,-0.5161
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0162,-0.216,-0.5149
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1743,-0.3737,-0.6722
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Kraken,-0.0012,-0.201,-0.4999
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0034,-0.2032,-0.5021
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1581,-0.3576,-0.6561
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0444,-0.2441,-0.5429
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0466,-0.2463,-0.5451
+2026-12-20 21:27:50,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0432,-0.2429,-0.5417
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Kraken / verkaufe Coinbase,-0.0152,-0.2149,-0.5138
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitstamp,0.0,-0.1998,-0.4988
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1371,-0.3366,-0.6352
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Coinbase / verkaufe Kraken,-0.0152,-0.2149,-0.5138
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0062,-0.206,-0.5049
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1433,-0.3428,-0.6413
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Kraken,-0.0096,-0.2094,-0.5083
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0158,-0.2156,-0.5145
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1378,-0.3373,-0.6358
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Kraken,-0.106,-0.3056,-0.6042
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.1122,-0.3118,-0.6104
+2026-12-20 21:27:50,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.097,-0.2966,-0.5953
+2026-12-20 21:27:50,Forex Dreieck,EUR>USD>GBP>EUR,-0.0063,-0.306,-0.7544
+2026-12-20 21:27:50,Forex Dreieck,EUR>GBP>USD>EUR,-0.0037,-0.3034,-0.7518
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Kraken / verkaufe Coinbase,-0.0056,-0.2054,-0.5043
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitstamp,0.0019,-0.1979,-0.4969
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1957,-0.3951,-0.6935
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Coinbase / verkaufe Kraken,-0.0186,-0.2184,-0.5173
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0147,-0.2144,-0.5134
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.2122,-0.4116,-0.7099
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Kraken,-0.004,-0.2037,-0.5027
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0075,-0.2073,-0.5062
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1976,-0.397,-0.6954
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0327,-0.2324,-0.5313
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0362,-0.236,-0.5348
+2026-12-20 21:28:22,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0288,-0.2285,-0.5274
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Kraken / verkaufe Coinbase,-0.0124,-0.2122,-0.5111
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitstamp,0.0028,-0.1971,-0.496
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitfinex,-0.2079,-0.4073,-0.7057
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Coinbase / verkaufe Kraken,-0.0145,-0.2142,-0.5131
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0062,-0.206,-0.5049
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.2169,-0.4162,-0.7145
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Kraken,-0.009,-0.2087,-0.5077
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0158,-0.2156,-0.5145
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.2114,-0.4108,-0.7091
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0454,-0.2451,-0.544
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0523,-0.252,-0.5508
+2026-12-20 21:28:22,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0372,-0.2369,-0.5357
+2026-12-20 21:28:22,Forex Dreieck,EUR>USD>GBP>EUR,-0.0032,-0.3029,-0.7513
+2026-12-20 21:28:22,Forex Dreieck,EUR>GBP>USD>EUR,-0.0076,-0.3073,-0.7557
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Kraken / verkaufe Coinbase,-0.0099,-0.2096,-0.5086
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitstamp,-0.0057,-0.2055,-0.5044
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1918,-0.3912,-0.6896
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Coinbase / verkaufe Kraken,-0.013,-0.2128,-0.5117
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0178,-0.2176,-0.5165
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.2039,-0.4033,-0.7017
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Kraken,0.0048,-0.1951,-0.494
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0042,-0.204,-0.5029
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.1862,-0.3856,-0.684
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Kraken,-0.0377,-0.2374,-0.5363
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.0466,-0.2464,-0.5452
+2026-12-20 21:28:54,Krypto BTC/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.0425,-0.2422,-0.541
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Kraken / verkaufe Coinbase,-0.0096,-0.2094,-0.5083
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitstamp,-0.0021,-0.2019,-0.5008
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Kraken / verkaufe Bitfinex,-0.1343,-0.3338,-0.6324
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Coinbase / verkaufe Kraken,-0.0138,-0.2135,-0.5125
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitstamp,-0.0124,-0.2122,-0.5111
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Coinbase / verkaufe Bitfinex,-0.1446,-0.3441,-0.6426
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Kraken,-0.0041,-0.2039,-0.5029
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Coinbase,-0.0103,-0.2101,-0.509
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitstamp / verkaufe Bitfinex,-0.135,-0.3345,-0.6331
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Kraken,-0.117,-0.3165,-0.6151
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Coinbase,-0.1231,-0.3227,-0.6213
+2026-12-20 21:28:54,Krypto ETH/EUR,kaufe Bitfinex / verkaufe Bitstamp,-0.1156,-0.3151,-0.6138
+2026-12-20 21:28:54,Forex Dreieck,EUR>USD>GBP>EUR,-0.0057,-0.3054,-0.7538
+2026-12-20 21:28:54,Forex Dreieck,EUR>GBP>USD>EUR,-0.0055,-0.3052,-0.7536
