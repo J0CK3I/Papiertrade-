@@ -1,9 +1,9 @@
-# Ereigniskalender (Datendatei, Stand 2026-12-24)
+# Ereigniskalender (Datendatei, Stand 2026-12-26)
 
 | Datum/Zeitraum | Ereignis | Art | Fenster aktiv ab | Quelle |
 |---|---|---|---|---|
-| laufend | Ukraine: US-vermittelte Feiertags-Waffenruhen 23.-25.12., 30.12.-01.01., 05.-07.01. (je 22:01 MEZ); Selenskyj will dauerhafte Waffenruhe, Kreml: keine Verlaengerungsanfrage, Gespraeche mit US-Beteiligung nach Feiertagen ohne Termin | Verhandlungen | laufend | ms-aktuell 23.12.2026; Euronews 12.12.2026 |
-| laufend | Iran-Krieg / Strasse von Hormus (Tag ca. 297): Tankerangriffe, US-Blockade; Brent 90,65 USD (23.12., -3,5 %), Trump schliesst sofortigen Angriff aus | Geopolitik/Energie | laufend | Invezz/globaloilshock 23.12.2026; Asiae 24.12.2026 |
+| laufend | Ukraine: Weihnachts-Waffenruhe 26.12. beendet, Kiew erneut unter Beschuss (ZDF/Handelsblatt 26.12.2026); US-vermittelte Feiertags-Waffenruhen 23.-25.12., 30.12.-01.01., 05.-07.01. (je 22:01 MEZ); Selenskyj will dauerhafte Waffenruhe, Kreml: keine Verlaengerungsanfrage, Gespraeche mit US-Beteiligung nach Feiertagen ohne Termin | Verhandlungen | laufend | ms-aktuell 23.12.2026; Euronews 12.12.2026 |
+| laufend | Iran-Krieg / Strasse von Hormus (Tag ca. 297): Tankerangriffe, US-Blockade; Brent 26.12. unter 90 USD (vietnam.vn 26.12.2026; 23.12.: 90,65), Trump schliesst sofortigen Angriff aus | Geopolitik/Energie | laufend | Invezz/globaloilshock 23.12.2026; Asiae 24.12.2026 |
 | laufend | KI-/Tech: Chip-Exportgesetz (Kongress einstimmig) wartet auf Trump-Unterschrift/Veto, Frist ca. 01.01.; Nvidia +4,3 % am 23.12.; S&P 500 7.378, Nasdaq 25.029, DAX 26.306 (Xetra 24.-27.12. zu) | Marktstress/Regulierung | laufend | Asiae 24.12.2026; aktiencheck 24.12.2026 |
 | 2026-12-22 | Treffen Trump - Israels neuer Ministerpraesident Eisenkot (Gaza-Friedensplan); Dax Schluss 21.12. 25.787 (+1,3 %), S&P 500 7.349 (+0,7 %, 4. Gewinntag) | Geopolitik | 2026-12-19 | onvista/Reuters 22.12.2026 |
 | (erledigt) 2026-12-23 | US-PCE Nov: 3,8 % gesamt, Kern 3,4 % (3-Jahreshoch, ueber Erw.); BIP Q3 4,3 %; Fed-Hike-Wahrscheinlichkeit Jan 85 % (CME FedWatch) | Konjunkturdaten | 2026-12-20 | Asiae 24.12.2026; finwire 23.12.2026 |
