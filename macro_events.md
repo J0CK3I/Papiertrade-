@@ -1,4 +1,4 @@
-# Ereigniskalender (Datendatei, Stand 2026-12-26)
+# Ereigniskalender (Datendatei, Stand 2026-12-27)
 
 | Datum/Zeitraum | Ereignis | Art | Fenster aktiv ab | Quelle |
 |---|---|---|---|---|
@@ -14,4 +14,5 @@
 | 2027-01-13 | US-Verbraucherpreise Dezember | Konjunkturdaten | 2027-01-10 | BLS Kalender 2027 |
 | 2027-01-26 / 2027-01-27 | Fed-Zinsentscheid (FOMC) | Zinsentscheid | 2027-01-23 | fedratecalc.com, Abruf 21.12.2026 |
 | 2027-03-19 | US-Uebergangshaushalt laeuft aus (CR bis dahin unterzeichnet, Shutdown im Dezember vermieden) | Haushalt | 2027-03-16 | CRFB 16.12.2026 |
-| 2027-01-01 | Frist Trump zu KI-Chip-Exportgesetz (Unterschrift/Veto) | Regulierung | 2026-12-29 | aktiencheck 24.12.2026 |
+| 2027-01-01 | Frist Trump zu KI-Chip-Exportgesetz: Trump kuendigte Unterschrift an ("no veto", NBC 24.12.), China droht mit Gegenmassnahmen/Seltene-Erden-Exportverbot | Regulierung | 2026-12-29 | ZeroHedge 24.12.2026; CNBC 23.12.2026 |
+| 2026-12-30 | FOMC-Protokoll (Abend, nach Xetra-Schluss); Xetra 30.12. nur bis 14:00 | Zinsentscheid | 2026-12-27 | dpa-AFX Wochenausblick 23.12.2026 |
