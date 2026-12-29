@@ -1,4 +1,4 @@
-# Ereigniskalender (Datendatei, Stand 2026-12-28)
+# Ereigniskalender (Datendatei, Stand 2026-12-29)
 
 | Datum/Zeitraum | Ereignis | Art | Fenster aktiv ab | Quelle |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@
 | 2027-03-19 | US-Uebergangshaushalt laeuft aus (CR bis dahin unterzeichnet, Shutdown im Dezember vermieden) | Haushalt | 2027-03-16 | CRFB 16.12.2026 |
 | 2027-01-01 | Frist Trump zu KI-Chip-Exportgesetz: laut dpa-AFX 28.12. will Trump weder unterschreiben noch Veto einlegen (Inkrafttreten ohne Unterschrift moeglich); frueher NBC 24.12. "no veto", China droht mit Gegenmassnahmen/Seltene-Erden-Exportverbot | Regulierung | 2026-12-29 | dpa-AFX 28.12.2026; ZeroHedge 24.12.2026 |
 | 2026-12-30 | FOMC-Protokoll (Abend, nach Xetra-Schluss); Xetra 30.12. nur bis 14:00 | Zinsentscheid | 2026-12-27 | dpa-AFX Wochenausblick 23.12.2026 |
+| laufend | US-Militaerschlag gegen Kuba (ca. 27./28.12.): UN-Sicherheitsrat tagt 29.12., US-Kongress laedt Aussenminister vor; Maerkte kaum beeindruckt (Brent 91,14, Dax-Vorboerse ca. 26.450, Dax +6,6 % in 6 Tagen; S&P 500 28.12. -0,16 %) | Geopolitik | 2026-12-29 | dpa-AFX/ariva 29.12.2026; derStandard/Handelsblatt 29.12.2026 |
