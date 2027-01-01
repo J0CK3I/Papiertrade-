@@ -91,6 +91,7 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",28,-0.0004860266409974263,-0.0014860266409974262,-0.0014860266409974267
 2026-12-29,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",23,-0.0034658312679762297,-0.00446583126797623,-0.004465831267976231
 2026-12-30,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",24,-0.008333353994928017,-0.009333353994928018,-0.009333353994928018
+2026-12-31,US (grosse Aktien),"Ausbruch ueber Vortageshoch, Ausstieg Schluss",4,0.0020203784446518047,0.0010203784446518047,0.0010203784446518047
 2026-12-10,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),24,-0.018699262893235428,-0.01969926289323543,-0.01969926289323543
 2026-12-11,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),8,0.00785247678764353,0.006852476787643531,0.00685247678764353
 2026-12-14,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),1,-0.004705900304457722,-0.005705900304457722,-0.005705900304457722
@@ -105,6 +106,7 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),8,0.01473402988536339,0.013734029885363389,0.013734029885363389
 2026-12-29,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),5,-0.0006850447916652458,-0.0016850447916652459,-0.001685044791665246
 2026-12-30,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),0,0.0,0.0,0.0
+2026-12-31,US (grosse Aktien),Gap-Down kaufen (Eroeffnung >1 % unter Vortag),1,-0.019891955072455114,-0.020891955072455115,-0.020891955072455115
 2026-12-10,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),2,-0.013439190248965727,-0.014439190248965728,-0.014439190248965728
 2026-12-11,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),4,0.02961595768920966,0.02861595768920966,0.02861595768920966
 2026-12-14,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),7,0.001628267721884196,0.0006282677218841959,0.0006282677218841951
@@ -119,6 +121,7 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-29,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),0,0.0,0.0,0.0
 2026-12-30,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),2,0.00745938900200116,0.00645938900200116,0.00645938900200116
+2026-12-31,US (grosse Aktien),Gap-Up mitgehen (Eroeffnung >1 % ueber Vortag),1,0.0008557943198388429,-0.0001442056801611571,-0.0001442056801611571
 2026-12-10,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),7,-0.0044706971166870646,-0.005470697116687065,-0.0054706971166870655
 2026-12-11,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),31,0.005645250125697073,0.004645250125697073,0.004645250125697072
 2026-12-14,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),21,-0.007600112897975252,-0.008600112897975253,-0.008600112897975253
@@ -133,6 +136,7 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),1,-0.008225618119611089,-0.00922561811961109,-0.00922561811961109
 2026-12-29,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),7,0.004174294354268098,0.0031742943542680977,0.0031742943542680977
 2026-12-30,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),8,-0.013800719740013845,-0.014800719740013846,-0.014800719740013846
+2026-12-31,US (grosse Aktien),IBS-Rueckkehr (Vortag schloss nahe Tagestief),27,-0.004594188922667267,-0.005594188922667267,-0.005594188922667268
 2026-12-10,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.015404537990269349,-0.01640453799026935,-0.01640453799026935
 2026-12-11,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,0.0039285206670744,0.0029285206670743996,0.002928520667074399
 2026-12-14,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.012730731185864368,-0.013730731185864369,-0.013730731185864369
@@ -147,6 +151,7 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,0.0028310789344816434,0.0018310789344816434,0.001831078934481643
 2026-12-29,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.00016293620264047572,-0.0011629362026404758,-0.001162936202640476
 2026-12-30,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.00936399328871946,-0.01036399328871946,-0.010363993288719462
+2026-12-31,US (grosse Aktien),"Immer: Eroeffnung kaufen, Schluss verkaufen",50,-0.005099618782082622,-0.006099618782082622,-0.006099618782082623
 2026-12-10,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),5,-0.019443320504211447,-0.020443320504211448,-0.020443320504211448
 2026-12-11,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),7,0.011582399868808888,0.010582399868808889,0.010582399868808887
 2026-12-14,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),5,-0.007538295372291071,-0.00853829537229107,-0.00853829537229107
@@ -161,3 +166,4 @@ datum,universum,strategie,trades,brutto_avg,netto_avg,tagesrendite_netto
 2026-12-28,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),4,-0.001624777246780451,-0.002624777246780451,-0.002624777246780452
 2026-12-29,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),9,-0.0010609779931802417,-0.0020609779931802415,-0.002060977993180242
 2026-12-30,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),2,-0.012841522350597212,-0.013841522350597213,-0.013841522350597213
+2026-12-31,US (grosse Aktien),Zufalls-Kontrolle (10 % der Werte),1,-0.004078489467847168,-0.005078489467847168,-0.005078489467847168
